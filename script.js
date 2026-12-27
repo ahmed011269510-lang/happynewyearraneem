@@ -91,7 +91,7 @@ const secretLetter = document.getElementById("secret-letter");
 const tapHint = document.getElementById("tap-hint");
 
 giftBox.addEventListener("click", () => {
-  secretLetter.classList.add("revealed");
+  secretLetter.classList.toggle("revealed");
   tapHint.textContent = "OPENED ❤️";
   secretLetter.scrollIntoView({ behavior: "smooth", block: "center" });
 });
